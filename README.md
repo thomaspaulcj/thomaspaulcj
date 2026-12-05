@@ -1,100 +1,83 @@
-<div align="center">
+<a href="https://www.thomaspaulcj.work"><img src="./assets/fieldbook.svg" width="100%" alt="Thomas Paul CJ — Engineering fieldbook. Software Engineer I. Full stack development and applied AI, Kochi, India." /></a>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:163b65&height=180&text=THOMAS%20PAUL%20CJ&fontSize=36&fontColor=e6edf3&desc=FULL%20STACK%20ENGINEERING%20%2F%20APPLIED%20AI&descSize=13&descAlignY=70" width="100%" alt="Thomas Paul CJ — Full Stack Engineering / Applied AI" />
+<p align="right"><a href="https://www.thomaspaulcj.work">Portfolio ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/thomaspaulcj/">LinkedIn ↗</a> &nbsp; / &nbsp; <a href="mailto:thomaspaulcj921@gmail.com">Say hello ↗</a></p>
 
-### From interface to API. From data to something useful.
+## A little context before the code.
 
-**Software Engineer I at PriceSenz · Kochi, India**
+I'm **Thomas**, a **Software Engineer I at PriceSenz**. I work across interfaces, APIs and databases on education and renewable-energy applications. My background is in **AI & Data Science, SJCET Palai ’26**.
 
-I build web applications across the frontend, backend and database.  
-My public projects explore a second question: how can AI make software more useful?
+This is my public fieldbook: web products, models, experiments and the connections between them.
 
-[**Portfolio ↗**](https://www.thomaspaulcj.work) &nbsp; / &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/thomaspaulcj/) &nbsp; / &nbsp; [**Email ↗**](mailto:thomaspaulcj921@gmail.com)
+<br />
 
-</div>
+<img src="./assets/experiments.svg" width="100%" alt="Four experiments: Identify.AI, from description to facial sketch; EchoBI, from spreadsheet to insight; Air Dash, from gesture to flight; Will it rain, from forecast to advice." />
 
----
+### Open an experiment
 
-### 01 / What I work on
+<details open>
+<summary><b>01 &nbsp; Identify.AI — a description becomes a face</b></summary>
 
-At **PriceSenz**, I contribute to full-stack applications across education and renewable energy. I work with **React, Next.js, Node.js, Express, PostgreSQL and TypeORM**.
+An eyewitness description enters a Stable Diffusion pipeline fine-tuned with LoRA; a facial sketch comes out. A Flask API connects the model to a React interface.
 
-I graduated in **Artificial Intelligence & Data Science** from **SJCET Palai (2026)**. Outside work, I experiment with computer vision, generative models and tools that turn data into clear explanations.
+**Team project · IEEE Xplore / ICEI 2026 · 1st place, EmergeX Project Expo**
 
-### 02 / Selected builds
+[Explore the repository →](https://github.com/thomaspaulcj/Identify.ai)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-#### [Identify.AI ↗](https://github.com/thomaspaulcj/Identify.ai)
-**Written description → facial sketch**
+<details>
+<summary><b>02 &nbsp; EchoBI — a spreadsheet starts making sense</b></summary>
 
-A team-built pipeline using Stable Diffusion with LoRA, a Flask API and a React frontend. Published on **IEEE Xplore through ICEI 2026**; **1st place at EmergeX Project Expo**.
+A team-built data tool pairing XGBoost chart recommendations with plain-language insights from a local LLM. Built with Python and Streamlit.
 
-<sub>GENERATIVE AI &nbsp; / &nbsp; STABLE DIFFUSION · FLASK · REACT</sub>
+[Explore the repository →](https://github.com/thomaspaulcj/EchoBI)
 
-</td>
-<td width="50%" valign="top">
+</details>
 
-#### [EchoBI ↗](https://github.com/thomaspaulcj/EchoBI)
-**Spreadsheet → understandable insights**
+<details>
+<summary><b>03 &nbsp; Air Dash — your hand becomes the controller</b></summary>
 
-Chart recommendations with XGBoost and plain-language explanations from a local LLM. Built with a team to make spreadsheet analysis more approachable.
+A Flappy Bird-style Unity game steered through a webcam. Python and OpenCV interpret hand gestures; C# turns them into flight.
 
-<sub>DATA TOOLS &nbsp; / &nbsp; PYTHON · STREAMLIT · XGBOOST</sub>
+[Explore the repository →](https://github.com/thomaspaulcj/Flappy-Bird-Game-with-Hand-Detection)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-#### [Air Dash ↗](https://github.com/thomaspaulcj/Flappy-Bird-Game-with-Hand-Detection)
-**Hand gesture → game control**
+<details>
+<summary><b>04 &nbsp; Will it rain? — a forecast becomes a plan</b></summary>
 
-A Flappy Bird-style Unity game controlled through a webcam, connecting Python and OpenCV gesture detection to gameplay.
+A weather-responsive web app built for NASA Space Apps Challenge 2025. Gemini translates forecast data into practical suggestions for the day.
 
-<sub>COMPUTER VISION &nbsp; / &nbsp; UNITY · C# · PYTHON · OPENCV</sub>
+[Explore the repository →](https://github.com/thomaspaulcj/will-it-rain-on-my-parade-)
 
-</td>
-<td width="50%" valign="top">
+</details>
 
-#### [Will it rain? ↗](https://github.com/thomaspaulcj/will-it-rain-on-my-parade-)
-**Weather forecast → practical advice**
+<br />
 
-A NASA Space Apps Challenge 2025 project combining a weather-responsive scene with Gemini-powered suggestions for the day.
+### What connects the layers
 
-<sub>WEB EXPERIMENT &nbsp; / &nbsp; JAVASCRIPT · GEMINI · WEATHER DATA</sub>
+```text
+INTERFACE       React · Next.js · TypeScript · Tailwind CSS
+     ↓
+SERVICES        Node.js · Express · Flask
+     ↓
+DATA            PostgreSQL · TypeORM
+     ↳ EXPERIMENTS   Python · OpenCV · LLMs · Stable Diffusion
+```
 
-</td>
-</tr>
-</table>
+**Other pages in the fieldbook** &nbsp; [Calm.ai](https://github.com/thomaspaulcj/Calm.ai---Your-Mindful-Companion) — a hackathon wellness prototype; [Krakens](https://github.com/thomaspaulcj/Krakens-For-A-Greener-Future) — an educational site exploring climate, ocean and land.
 
-**More experiments:** [Calm.ai](https://github.com/thomaspaulcj/Calm.ai---Your-Mindful-Companion), a hackathon wellness prototype · [Krakens](https://github.com/thomaspaulcj/Krakens-For-A-Greener-Future), an educational site about climate, ocean and land.
+<details>
+<summary><b>A few milestones along the way</b></summary>
 
-### 03 / My toolkit
+- **IEEE Xplore / ICEI 2026** — co-author, Identify.ai
+- **SAEINDIA Student Convention 2025** — 1st place, Python Programming
+- **VISAT Dhruva ’25** — 1st place, EmergeX Project Expo
+- **BLITZKREIG 2024, Sacred Heart College** — 1st place
+- **NASA Space Apps Challenge 2025** — Galactic Problem Solver
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Interface** | React · Next.js · TypeScript · JavaScript · Tailwind CSS |
-| **Services & data** | Node.js · Express · PostgreSQL · TypeORM · Flask |
-| **Applied AI** | Python · OpenCV · XGBoost · LLMs · Stable Diffusion · LoRA |
-| **Workflow & experiments** | Git · GitHub · Figma · Unity |
-
-### 04 / Along the way
-
-- **IEEE Xplore publication** — co-author, Identify.ai · ICEI 2026
-- **1st place** — Python Programming · SAEINDIA Student Convention 2025
-- **1st place** — EmergeX Project Expo · VISAT Dhruva ’25
-- **1st place** — BLITZKREIG Hackathon 2024 · Sacred Heart College, Kochi
-- **Galactic Problem Solver** — NASA International Space Apps Challenge 2025
+</details>
 
 ---
 
-<div align="center">
-
-**Useful software starts with curiosity. It gets better through iteration.**
-
-[Explore my work →](https://www.thomaspaulcj.work)
-
-</div>
+**Good software gives an idea somewhere to go.** &nbsp; [See what I'm building ↗](https://www.thomaspaulcj.work)
