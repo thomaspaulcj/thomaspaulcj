@@ -1,6 +1,6 @@
 <a href="https://www.thomaspaulcj.work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/fieldbook.svg" /><img src="./assets/fieldbook-motion.svg" width="100%" alt="Thomas Paul CJ — Engineering fieldbook. Software Engineer I. Full stack development and applied AI, Kochi, India." /></picture></a>
 
-<p align="right"><a href="https://www.thomaspaulcj.work">Portfolio ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/thomaspaulcj/">LinkedIn ↗</a> &nbsp; / &nbsp; <a href="mailto:thomaspaulcj921@gmail.com">Say hello ↗</a></p>
+<p align="right"><a href="https://www.thomaspaulcj.work"><img src="./assets/nav-portfolio.svg" width="144" height="40" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/thomaspaulcj/"><img src="./assets/nav-linkedin.svg" width="144" height="40" alt="LinkedIn" /></a> <a href="mailto:thomaspaulcj921@gmail.com"><img src="./assets/nav-contact.svg" width="144" height="40" alt="Say hello" /></a></p>
 
 ## A little context before the code.
 

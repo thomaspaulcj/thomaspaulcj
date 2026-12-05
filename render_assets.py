@@ -82,3 +82,11 @@ for i,(x,y,name,caption) in enumerate([(0,64,'Identify.AI','DESCRIPTION / FACIAL
         body += '<path d="M59 222a27 27 0 0 1 8-52q15-45 58-28 24-23 47 3 39 1 36 37 28 18 9 40z" fill="#f1efe6"/><path class="drops" d="m87 238-5 12m36-12-5 12m36-12-5 12" stroke="#f15732"/><path d="M258 185h54m-10-10 10 10-10 10M354 141h161v111H354zm0 29h161m-117-44v29m62-29v29m-80 51 15 15 29-34"/>'
     body += '</g></g>'
 (ASSETS/'experiments-motion.svg').write_text(svg(body,740,'Experiment index: Identify.AI, EchoBI, Air Dash and Will it rain'),encoding='utf-8')
+
+# Separate image links keep the navigation clickable within GitHub's README renderer.
+for filename, label, primary in [('portfolio','PORTFOLIO',True),('linkedin','LINKEDIN',False),('contact','SAY HELLO',False)]:
+    fill, foreground = (ACCENT, INK) if primary else (PAPER, INK)
+    artwork = f'<svg xmlns="http://www.w3.org/2000/svg" width="144" height="40" viewBox="0 0 144 40"><title>{label}</title><rect x=".5" y=".5" width="143" height="39" rx="3" fill="{fill}" stroke="{fill}"/>'
+    artwork += text(14,25,label,12,foreground,extra='letter-spacing="1"')
+    artwork += f'<path d="M117 25 129 13m-10 0h10v10" stroke="{foreground}" fill="none" stroke-width="1.5"/></svg>'
+    (ASSETS/f'nav-{filename}.svg').write_text(artwork,encoding='utf-8')
