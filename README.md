@@ -1,4 +1,4 @@
-<a href="https://www.thomaspaulcj.work"><img src="./assets/fieldbook.svg" width="100%" alt="Thomas Paul CJ — Engineering fieldbook. Software Engineer I. Full stack development and applied AI, Kochi, India." /></a>
+<a href="https://www.thomaspaulcj.work"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/fieldbook.svg" /><img src="./assets/fieldbook-motion.svg" width="100%" alt="Thomas Paul CJ — Engineering fieldbook. Software Engineer I. Full stack development and applied AI, Kochi, India." /></picture></a>
 
 <p align="right"><a href="https://www.thomaspaulcj.work">Portfolio ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/thomaspaulcj/">LinkedIn ↗</a> &nbsp; / &nbsp; <a href="mailto:thomaspaulcj921@gmail.com">Say hello ↗</a></p>
 
@@ -10,7 +10,7 @@ This is my public fieldbook: web products, models, experiments and the connectio
 
 <br />
 
-<img src="./assets/experiments.svg" width="100%" alt="Four experiments: Identify.AI, from description to facial sketch; EchoBI, from spreadsheet to insight; Air Dash, from gesture to flight; Will it rain, from forecast to advice." />
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/experiments.svg" /><img src="./assets/experiments-motion.svg" width="100%" alt="Four experiments: Identify.AI, from description to facial sketch; EchoBI, from spreadsheet to insight; Air Dash, from gesture to flight; Will it rain, from forecast to advice." /></picture>
 
 ### Open an experiment
 
